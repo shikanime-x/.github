@@ -2,7 +2,7 @@
 
 Organization profile and shared configuration for the shikanime-x org:
 public README, org-wide templates (issue, PR, discussion, CODEOWNERS),
-Renovate config, and reusable workflow snippets under `.github/workflows`.
+and Renovate config.
 
 **Language:** Nix (flake-provided dev shell).
 
